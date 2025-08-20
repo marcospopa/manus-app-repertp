@@ -24,7 +24,7 @@ function App() {
               <Route path="/setlists" element={<Setlists />} />
               <Route path="/rehearsals" element={<Rehearsals />} />
               <Route path="/events" element={<Events />} />
-              <Route path="/" element={<Members />} /> {/* Default route */}
+              <Route path="/" element={<Teams />} /> {/* Default route */}
             </Routes>
           </div>
         </div>

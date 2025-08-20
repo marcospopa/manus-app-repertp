@@ -6,12 +6,12 @@ const Sidebar = () => {
   const location = useLocation();
   
   const menuItems = [
-    { path: '/members', label: 'Miembros', icon: '👥' },
-    { path: '/teams', label: 'Equipos', icon: '🎵' },
-    { path: '/songs', label: 'Canciones', icon: '🎶' },
-    { path: '/setlists', label: 'Setlists', icon: '📋' },
-    { path: '/rehearsals', label: 'Ensayos', icon: '🎤' },
-    { path: '/events', label: 'Eventos', icon: '📅' },
+    { path: '/teams', label: 'Equipos', icon: '1️⃣' },
+    { path: '/members', label: 'Miembros', icon: '2️⃣' },
+    { path: '/songs', label: 'Canciones', icon: '3️⃣' },
+    { path: '/setlists', label: 'Setlists', icon: '4️⃣' },
+    { path: '/rehearsals', label: 'Ensayos', icon: '5️⃣' },
+    { path: '/events', label: 'Eventos', icon: '6️⃣' },
   ];
 
   return (
